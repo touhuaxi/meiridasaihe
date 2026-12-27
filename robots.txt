@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://touhuaxi.github.io/meiridasaihe/sitemap.xml
